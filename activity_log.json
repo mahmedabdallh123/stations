@@ -1,41 +1,13 @@
 [
   {
-    "timestamp": "2026-11-28T09:01:57.771707",
-    "username": "admin",
-    "action_type": "execute_maintenance",
-    "details": "تم تنفيذ صيانة 'غسل الحوض وتنظيفه' للماكينة حوض 3/2غزل بواسطة تيم",
-    "section": "المحطات"
-  },
-  {
-    "timestamp": "2026-11-28T09:01:34.738407",
-    "username": "admin",
-    "action_type": "execute_maintenance",
-    "details": "تم تنفيذ صيانة 'غسل الحوض وتنظيفه' للماكينة حوض 3/2غزل بواسطة تيم",
-    "section": "المحطات"
-  },
-  {
-    "timestamp": "2026-11-28T08:59:02.425509",
-    "username": "admin",
-    "action_type": "execute_maintenance",
-    "details": "تم تنفيذ صيانة 'غسيل وتنظيف وملئ حوض' للماكينة حوض 3/1غزل بواسطة تيم",
-    "section": "المحطات"
-  },
-  {
-    "timestamp": "2026-11-28T08:58:48.428988",
-    "username": "admin",
-    "action_type": "execute_maintenance",
-    "details": "تم تنفيذ صيانة 'غسيل وتنظيف وملئ حوض' للماكينة حوض 3/1غزل بواسطة تيم",
-    "section": "المحطات"
-  },
-  {
-    "timestamp": "2026-11-28T13:53:55.194905",
+    "timestamp": "2026-11-28T13:54:14.177533",
     "username": "admin",
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'تغير اول جريده خلفي240' للماكينة كرد3 بواسطة تيم",
     "section": "الكرد"
   },
   {
-    "timestamp": "2026-11-28T13:54:14.177533",
+    "timestamp": "2026-11-28T13:53:55.194905",
     "username": "admin",
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'تغير اول جريده خلفي240' للماكينة كرد3 بواسطة تيم",
