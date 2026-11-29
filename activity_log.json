@@ -12,5 +12,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'تغير اول جريده خلفي240' للماكينة كرد3 بواسطة تيم",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-11-29T13:42:27.645459",
+    "username": "مشرف_تحضيرات",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: قطع سير 700 للماكينة كرد17",
+    "section": "الكرد"
   }
 ]
