@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29T13:47:57.422046",
-    "username": "مشرف_تحضيرات",
-    "action_type": "execute_maintenance",
-    "details": "تم تنفيذ صيانة 'تغير اول جريده خلفي240' للماكينة كرد19 بواسطة م محمد عبدالله ",
-    "section": "الكرد"
-  },
-  {
-    "timestamp": "2026-11-29T13:46:46.735541",
-    "username": "مشرف_تحضيرات",
-    "action_type": "add_event",
-    "details": "تم إضافة عطل: قطع سير مسنن الطرفين 700 للماكينة كرد13",
-    "section": "الكرد"
-  },
-  {
-    "timestamp": "2026-11-29T13:44:48.174700",
-    "username": "مشرف_تحضيرات",
-    "action_type": "add_event",
-    "details": "تم إضافة عطل: قطع سير 1270 للماكينة كرد23",
-    "section": "الكرد"
-  },
-  {
-    "timestamp": "2026-11-29T13:43:41.135829",
-    "username": "مشرف_تحضيرات",
-    "action_type": "add_event",
-    "details": "تم إضافة عطل: قطع سير 1270 للماكينة كرد21",
-    "section": "الكرد"
-  },
-  {
-    "timestamp": "2026-11-29T13:42:27.645459",
-    "username": "مشرف_تحضيرات",
-    "action_type": "add_event",
-    "details": "تم إضافة عطل: قطع سير 700 للماكينة كرد17",
-    "section": "الكرد"
-  },
-  {
     "timestamp": "2026-11-30T11:27:02.690325",
     "username": "admin",
     "action_type": "execute_maintenance",
