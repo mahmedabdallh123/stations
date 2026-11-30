@@ -47,5 +47,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'سن الفلاتس' للماكينة كرد4 بواسطة تيم",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-11-30T18:57:25.371258",
+    "username": "admin",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'تغير اول جريده خلفي240' للماكينة كرد4 بواسطة تيم",
+    "section": "الكرد"
   }
 ]
