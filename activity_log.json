@@ -75,5 +75,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'تنظيف الحصيره وتشحيم' للماكينة مكبس السايلوهات بواسطة تيم",
     "section": "المكبس"
+  },
+  {
+    "timestamp": "2026-12-03T08:45:56.068423",
+    "username": "admin",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'صيانه شهريه' للماكينة BO-P بواسطة تيم",
+    "section": "التفتيح"
   }
 ]
