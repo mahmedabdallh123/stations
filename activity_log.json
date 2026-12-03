@@ -96,5 +96,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'صيانه شهريه' للماكينة CLU-1 بواسطة تيم",
     "section": "التفتيح"
+  },
+  {
+    "timestamp": "2026-12-03T08:47:05.533412",
+    "username": "admin",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'صيانه شهريه' للماكينة CLU-1 بواسطة تيم",
+    "section": "التفتيح"
   }
 ]
