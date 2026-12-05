@@ -5,5 +5,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'تنظيف وملء الحوض' للماكينة حوض البرم بواسطة تيم",
     "section": "المحطات"
+  },
+  {
+    "timestamp": "2026-12-05T16:03:10.185681",
+    "username": "مشرف_المكابس",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'تنظيف وملئ الحوض' للماكينة حوض التدوير بواسطة تيم",
+    "section": "المحطات"
   }
 ]
