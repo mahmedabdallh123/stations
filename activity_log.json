@@ -68,5 +68,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'فحص وتنظيف الحصيره' للماكينة BO-R بواسطة تيم",
     "section": "التفتيح"
+  },
+  {
+    "timestamp": "2026-12-13T12:56:18.129424",
+    "username": "مشرف_تحضيرات",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'فحص وتنظيف الحصيره' للماكينة BO-R بواسطة تيم",
+    "section": "التفتيح"
   }
 ]
