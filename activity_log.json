@@ -96,5 +96,12 @@
     "action_type": "add_event",
     "details": "تم إضافة عطل: قطع سير مسنن الطرفين 1270 للماكينة كرد2",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-12-13T13:05:43.880412",
+    "username": "admin",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: قطع سير مسنن الطرفين 1270 للماكينة كرد14",
+    "section": "الكرد"
   }
 ]
