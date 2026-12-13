@@ -89,5 +89,12 @@
     "action_type": "add_event",
     "details": "تم إضافة عطل: قطع سير كويلر مسنن دبل 700 للماكينة كرد1",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-12-13T13:04:46.727042",
+    "username": "admin",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: قطع سير مسنن الطرفين 1270 للماكينة كرد2",
+    "section": "الكرد"
   }
 ]
