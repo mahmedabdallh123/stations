@@ -54,5 +54,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة ' فك و تنظيف الحصيره' للماكينة مكبس التمشيط بواسطة تيم",
     "section": "المكبس"
+  },
+  {
+    "timestamp": "2026-12-16T13:24:54.543363",
+    "username": "admin",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة ' فك و تنظيف الحصيره' للماكينة مكبس التمشيط بواسطة تيم",
+    "section": "المكبس"
   }
 ]
