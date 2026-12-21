@@ -40,5 +40,12 @@
     "action_type": "add_event",
     "details": "تم إضافة عطل: قطع سير 700 للماكينة كرد17",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-12-21T07:07:33.916100",
+    "username": "مشرف_تحضيرات",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: تلف سير 3590 للماكينة BO-P",
+    "section": "التفتيح"
   }
 ]
