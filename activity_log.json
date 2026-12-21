@@ -47,5 +47,12 @@
     "action_type": "add_event",
     "details": "تم إضافة عطل: تلف سير 3590 للماكينة BO-P",
     "section": "التفتيح"
+  },
+  {
+    "timestamp": "2026-12-21T07:10:24.900782",
+    "username": "مشرف_تحضيرات",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: تلف عجله قضيب بلندوم للماكينة BO-P",
+    "section": "التفتيح"
   }
 ]
