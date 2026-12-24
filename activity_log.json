@@ -47,5 +47,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'صيانه شهريه' للماكينة CLU-1 بواسطة تيم",
     "section": "التفتيح"
+  },
+  {
+    "timestamp": "2026-12-24T15:43:54.743763",
+    "username": "مشرف_تحضيرات",
+    "action_type": "execute_maintenance",
+    "details": "تم تنفيذ صيانة 'صيانه شهريه' للماكينة MIX-1 بواسطة تيم",
+    "section": "التفتيح"
   }
 ]
