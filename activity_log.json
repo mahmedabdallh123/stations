@@ -26,5 +26,12 @@
     "action_type": "add_event",
     "details": "تم إضافة عطل: قطع سير 1200 مسنن طرفين للماكينة كرد11",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-12-29T13:41:36.536495",
+    "username": "admin",
+    "action_type": "add_event",
+    "details": "تم إضافة عطل: قطع سير 700 للماكينة كرد2",
+    "section": "الكرد"
   }
 ]
