@@ -12,5 +12,12 @@
     "action_type": "execute_maintenance",
     "details": "تم تنفيذ صيانة 'سن الفلاتس ' للماكينة كرد2 بواسطة تيم",
     "section": "الكرد"
+  },
+  {
+    "timestamp": "2026-12-31T10:22:14.805249",
+    "username": "مشرف_تحضيرات",
+    "action_type": "add_maintenance_task",
+    "details": "تم إضافة بند صيانة 'تغير الفلاتس المتحركه ' للماكينة كرد2 (فترة 8500 ساعة)",
+    "section": "الكرد"
   }
 ]
